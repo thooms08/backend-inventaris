@@ -1,0 +1,52 @@
+{
+    "name": "spatie/simple-excel",
+    "description": "Read and write simple Excel and CSV files",
+    "keywords": [
+        "spatie",
+        "simple-excel"
+    ],
+    "homepage": "https://github.com/spatie/simple-excel",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Freek Van der Herten",
+            "email": "freek@spatie.be",
+            "homepage": "https://spatie.be",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^9.0|^10.0|^11.0|^12.0|^13.0",
+        "openspout/openspout": "^4.30 || ^5.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "pestphp/pest": "^4.7 || ^5.3",
+        "spatie/pest-plugin-snapshots": "^2.3.1",
+        "spatie/temporary-directory": "^2.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Spatie\\SimpleExcel\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Spatie\\SimpleExcel\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "format": "vendor/bin/php-cs-fixer fix --allow-risky=yes",
+        "test": "vendor/bin/pest",
+        "test-coverage": "vendor/bin/pest --coverage-html coverage"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
